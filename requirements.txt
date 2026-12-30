@@ -1,0 +1,7 @@
+Numpy
+Streamlit
+Matplotlib
+Pandas
+Python3
+Scikit-learn
+Plotly
